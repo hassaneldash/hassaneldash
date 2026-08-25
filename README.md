@@ -65,30 +65,24 @@
  # About me
 <p>
   <!-- Source : https://giphy.com/gifs/M9kgjEsLG6LMbYC9dl -->
-  <img align="right" width="350" src="/assets/giphy.gif" alt="Coding gif" />
+  <img align="right" width="400" src="/assets/3.png" alt="Coding gif" />
   <br/>
 
   👨‍💻 &emsp; Software Architect and Staff Engineer. <br/>
-  👨‍🏫 &emsp; Senior External Instructor at the Information Technology Institute (ITI). <br/>
-  🧭 &emsp; Senior Mentor at MCIT's Digital Egypt Pioneers Initiative (DEPI). <br/>
-  🎓 &emsp; CS50 Educator focused on computer science and software engineering education. <br/>
+  👨‍🏫 &emsp; External Instructor at the Information Technology Institute (ITI). <br/>
+  🧭 &emsp; Mentor/Instructor at MCIT's Digital Egypt Pioneers Initiative (DEPI). <br/>
+  🎓 &emsp; CS50 Educator focused on CS and SWE education. <br/>
   ❤️ &emsp; Passionate about teaching, mentoring, software architecture, and sharing practical knowledge. <br/>
-  🎓 &emsp; B.Sc. in Engineering <br/>
-  🎓 &emsp; M.Sc. in Engineering <br/>
-  🎓 &emsp; PhD Candidate. <br/>
-  🎓 &emsp; DBA Candidate. <br/>
+  🎓 &emsp; M.Sc. and B.Sc. in Engineering. <br/>
+  🎓 &emsp; DBA and PhD Candidate. <br/>
   🎓 &emsp; Graduate of the Information Technology Institute (ITI). <br/>
   🎓 &emsp; Completed the Accelerated Computer Science Fundamentals specialization from the University of Illinois Urbana-Champaign. <br/>
-  🪪 &emsp; Meta-certified Generalist Software Engineer. <br/>
-  🪪 &emsp; Meta-certified Full-Stack Software Engineer. <br/>
-  🪪 &emsp; Meta-certified Mobile Developer (Native/Cross-Platform). <br/>
-  🪪 &emsp; IBM-certified Full-Stack Software Developer. <br/>
-  🪪 &emsp; IBM-certified Full-Stack JavaScript Developer. <br/>
-  🪪 &emsp; HackerRank-certified Software Engineer. <br/>
-  🪪 &emsp; HackerRank-certified Frontend Developer (React). <br/>
+  🪪 &emsp; Meta-certified Generalist, Full-Stack Software Engineer and Mobile Developer (Native/Cross-Platform). <br/>
+  🪪 &emsp; IBM-certified Full-Stack Software and Full-Stack JavaScript Developer. <br/>
+  🪪 &emsp; HackerRank-certified Software Engineer and Frontend Developer (React). <br/>
   📜 &emsp; Completed Udacity's Advanced Android Kotlin Developer Nanodegree. <br/>
   ⭐ &emsp; Focused on clean code, scalable architecture, design patterns, and maintainable software. <br/>
-  🏅 &emsp; LinkedIn Top Teaching Voice. <br/>
+  🏅 &emsp; Formerly LinkedIn Top Teaching Voice. <br/>
   📧 &emsp; Reach me anytime: [Telegram](https://t.me/hassaneldash)<br/>
   💬 &emsp; Email me: [hassanmeldash@gmail.com](mailto:hassanmeldash@gmail.com)<br/>
 </p>
