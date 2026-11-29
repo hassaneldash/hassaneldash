@@ -73,8 +73,7 @@
   🧭 &emsp; Mentor/Instructor at MCIT's Digital Egypt Pioneers Initiative (DEPI). <br/>
   🎓 &emsp; CS50 Educator focused on CS and SWE education. <br/>
   ❤️ &emsp; Passionate about teaching, mentoring, software architecture, and sharing practical knowledge. <br/>
-  🎓 &emsp; M.Sc. and B.Sc. in Engineering. <br/>
-  🎓 &emsp; DBA and PhD Candidate. <br/>
+  🎓 &emsp; M.Sc. and B.Sc. in Engineering, and DBA Candidate.  <br/>
   🎓 &emsp; Graduate of the Information Technology Institute (ITI). <br/>
   🎓 &emsp; Completed the Accelerated Computer Science Fundamentals specialization from the University of Illinois Urbana-Champaign. <br/>
   🪪 &emsp; Meta-certified Generalist, Full-Stack Software Engineer and Mobile Developer (Native/Cross-Platform). <br/>
